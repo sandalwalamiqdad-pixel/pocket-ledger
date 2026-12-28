@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block content %}
+
+<article class="legal">
+    <header class="legal-header">
+        <h1 class="legal-title">Privacy Policy</h1>
+        <p class="legal-updated">Last updated: 28 December 2026</p>
+    </header>
+
+    <p>This Privacy Policy explains how Spendly, a personal expense tracking web application ("Spendly", "we", "us"), handles information.</p>
+    <p>Spendly is under development. Account registration, sign-in and expense recording are not yet operational, and the application does not currently save account or expense data. We will update this policy before that changes.</p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+        <li><strong>Account details:</strong> the registration form has fields for your name, email address and password, and the sign-in form has fields for your email address and password. These forms are not yet operational, so please do not submit real details. Anything you submit is sent to our server, but the application does not process or save it.</li>
+        <li><strong>Expense details:</strong> Spendly is intended to record the amount, category, date and description of expenses you enter. This feature is not yet available, and no expense data is collected.</li>
+        <li><strong>Technical information:</strong> when you visit, the web server receives standard request information, such as your IP address, the page requested and the time of the request, and may record it in server logs.</li>
+    </ul>
+    <p>Spendly does not connect to your bank or ask for bank account or card details.</p>
+
+    <h2>2. How Information Is Used</h2>
+    <p>Technical information is used to deliver pages and to diagnose problems. When accounts and expense recording become available, account details are intended to be used to create your account and sign you in, and expense details to show you your own spending records.</p>
+
+    <h2>3. Storage and Security</h2>
+    <p>The application does not currently store account or expense data. We will describe how that data is stored and protected here before those features launch. No website or method of transmission is completely secure, and we cannot guarantee absolute security.</p>
+
+    <h2>4. Cookies</h2>
+    <p>Spendly does not currently set any cookies, and does not use analytics or advertising trackers. If cookies are needed in future, for example to keep you signed in, we will update this section.</p>
+
+    <h2>5. Sharing of Information</h2>
+    <p>We do not sell your personal information or share it for advertising. Information may be received by others in these cases:</p>
+    <ul>
+        <li><strong>Google Fonts:</strong> our pages load fonts from Google's servers, so your browser sends Google your IP address and standard browser information. Google handles this under its own <a href="https://policies.google.com/privacy">privacy policy</a>.</li>
+        <li><strong>Hosting:</strong> any provider hosting the Service may process technical information in order to run it.</li>
+        <li><strong>Legal requirements:</strong> we may disclose information where the law requires it.</li>
+    </ul>
+
+    <h2>6. Your Rights</h2>
+    <p>Depending on applicable law, including India's Digital Personal Data Protection Act, 2023 as its provisions come into force, you may have the right to:</p>
+    <ul>
+        <li>request access to your personal data;</li>
+        <li>ask for it to be corrected, updated or erased;</li>
+        <li>withdraw consent you have given; and</li>
+        <li>raise a grievance about how your data is handled.</li>
+    </ul>
+    <p>Spendly has no self-service tools for these requests at present. Please use the contact details below.</p>
+
+    <h2>7. Data Retention</h2>
+    <p>As no account or expense data is currently saved, there is none to retain. Any server logs are kept only as long as needed to run and troubleshoot the Service, or as required by law. We will set out retention details for account and expense data here before those features launch.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this policy as the Service develops. The revised version will be posted on this page with a new "Last updated" date.</p>
+
+    <h2>9. Contact</h2>
+    <p>For privacy questions or requests, contact us at [your-email@example.com]. Use of Spendly is also subject to our <a href="{{ url_for('terms') }}">Terms and Conditions</a>.</p>
+</article>
+
+{% endblock %}
